@@ -5,6 +5,16 @@ A PC application (SharpDevelop / C# WinForms) that talks to a Tiva C LaunchPad (
 - [tiva-uart-clock](https://github.com/kadir-y/tiva-uart-clock) – digital clock set over UART
 - [lm35-tiva-temperature](https://github.com/kadir-y/lm35-tiva-temperature) – UART clock + LM35 temperature measurement
 
+## Screenshots
+
+**Application window**
+
+![Serial Port GUI main window](docs/01-main-window.png)
+
+**Hardware:** Tiva C LaunchPad running [lm35-tiva-temperature](https://github.com/kadir-y/lm35-tiva-temperature). Line 1 of the LCD shows the text sent from the GUI (`Hello World`), line 2 shows the clock and the raw LM35 ADC value.
+
+![Tiva C LaunchPad with 16x2 LCD and LM35 on a breadboard](docs/02-hardware.jpg)
+
 ## Features
 
 | Section | Description |

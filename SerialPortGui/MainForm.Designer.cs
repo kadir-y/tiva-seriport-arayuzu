@@ -71,9 +71,9 @@ namespace SerialPortGui
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(160, 44);
+			this.label1.Location = new System.Drawing.Point(130, 44);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(50, 23);
+			this.label1.Size = new System.Drawing.Size(80, 23);
 			this.label1.TabIndex = 1;
 			this.label1.Text = "COM No";
 			// 
@@ -185,9 +185,9 @@ namespace SerialPortGui
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(171, 243);
+			this.label5.Location = new System.Drawing.Point(150, 243);
 			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(39, 23);
+			this.label5.Size = new System.Drawing.Size(60, 23);
 			this.label5.TabIndex = 14;
 			this.label5.Text = "Time";
 			// 
